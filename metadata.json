@@ -1,0 +1,6 @@
+{
+  "name": "مركز قيم للتدريب المتقدم",
+  "description": "الموقع الرسمي لمركز قيم للتدريب المتقدم - نحو تأهيل قانوني احترافي لامتحانات تنظيم مهنة القانون والمعادلة بالسودان",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
